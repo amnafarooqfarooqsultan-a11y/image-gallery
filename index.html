@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <title>Cars Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Cars Gallery</h1>
+
+<!-- Filter Buttons -->
+<div class="filters">
+  <button class="active" data-filter="all">All</button>
+  <button data-filter="sports">Sports</button>
+  <button data-filter="suv">SUV</button>
+  <button data-filter="luxury">Luxury</button>
+  <button data-filter="classic">Classic</button>
+  <button data-filter="vintage">Vintage</button>
+  <button data-filter="muscle">Muscle</button>
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+  <div data-category="sports">
+    <img src="sports-1.jpg" alt="Sports Car">
+  </div>
+
+  <div data-category="sports">
+    <img src="sports-2.jpg" alt="Sports Car">
+  </div>
+
+  <div data-category="suv">
+    <img src="suv-1.jpg" alt="SUV">
+  </div>
+
+  <div data-category="suv">
+    <img src="suv-2.jpg" alt="SUV">
+  </div>
+
+  <div data-category="luxury">
+    <img src="luxury-1.jpg" alt="Luxury">
+  </div>
+
+  <div data-category="luxury">
+    <img src="luxury-2.jpg" alt="Luxury">
+  </div>
+
+  <div data-category="classic">
+    <img src="classic-1.jpg" alt="Classic">
+  </div>
+
+  <div data-category="classic">
+    <img src="classic-2.jpg" alt="Classic">
+  </div>
+
+  <div data-category="vintage">
+    <img src="vintage-1.jpg" alt="Vintage">
+  </div>
+
+  <div data-category="vintage">
+    <img src="vintage-2.jpg" alt="Vintage">
+  </div>
+
+  <div data-category="muscle">
+    <img src="muscle-1.jpg" alt="Muscle">
+  </div>
+
+  <div data-category="muscle">
+    <img src="muscle-2.jpg" alt="Muscle">
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <span class="prev">&#10094;</span>
+  <img src="" alt="">
+  <span class="next">&#10095;</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
